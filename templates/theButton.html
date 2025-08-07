@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jinja Header Update</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/imported/bootstrap.min.css') }}">
+</head>
+<body class="bg-light text-center p-5">
+
+    <input type="text" id="inputField" placeholder="Type something..." class="form-control w-50 mx-auto mb-3">
+    <h1 id="dynamicHeader">Your text will appear here</h1>
+
+    <!-- Bring in the JS file -->
+    <script src="{{ url_for('static', filename='js/testJS.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- Bootstrap CSS (locally served) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/imported/bootstrap.min.css') }}">
+    <!-- Optional: your custom overrides -->
+
+  </head>
+  <body class="bg-light text-dark">
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="bi bi-house-door"></i> My Flask App
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('chunk1') }}">Preview</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('chunk2') }}">Chunk 2</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('chunk3') }}">Chunk 3</a>
+             </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('chunk4') }}">Chunk 4</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('theButton') }}">Button</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container-fluid bg-gradient text-white py-5" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+      <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">Welcome to Your Flask Application</h1>
+        <p class="lead mb-4">Explore different sections of your application with the navigation below</p>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="alert alert-light shadow-sm" role="alert">
+              <i class="bi bi-info-circle"></i> Choose a section to get started with your journey!
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="row g-4">
+
+  <!-- Preview Card -->
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm border-0 hover-card">
+      <div class="card-body text-center p-4">
+        <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+          <i class="bi bi-eye fs-4"></i>
+        </div>
+        <h5 class="card-title fw-bold">Preview Section</h5>
+        <p class="card-text text-muted">Take a look at the VERY first chunky i downloaded.</p>
+        <a href="{{ url_for('chunk1') }}" class="btn btn-primary btn-lg stretched-link">
+          Go to Preview
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chunk 2 Card -->
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm border-0 hover-card">
+      <div class="card-body text-center p-4">
+        <div class="bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+          <i class="bi bi-grid fs-4"></i>
+        </div>
+        <h5 class="card-title fw-bold">Chunk 2</h5>
+        <p class="card-text text-muted">Access the second section with additional features and content.</p>
+        <a href="{{ url_for('chunk2') }}" class="btn btn-success btn-lg stretched-link">
+          Go to Chunk 2
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chunk 3 Card -->
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm border-0 hover-card">
+      <div class="card-body text-center p-4">
+        <div class="bg-warning text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+          <i class="bi bi-puzzle fs-4"></i>
+        </div>
+        <h5 class="card-title fw-bold">Chunk 3</h5>
+        <p class="card-text text-muted">Explore the third section for more advanced features and tools.</p>
+        <a href="{{ url_for('chunk3') }}" class="btn btn-warning btn-lg stretched-link">
+          Go to Chunk 3
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chunk 4 Card -->
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm border-0 hover-card">
+      <div class="card-body text-center p-4">
+        <div class="bg-danger text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+          <i class="bi bi-box-seam fs-4"></i>
+        </div>
+        <h5 class="card-title fw-bold">Chunk 4</h5>
+        <p class="card-text text-muted">Final section with additional integrations and goodies.</p>
+        <a href="{{ url_for('chunk4') }}" class="btn btn-danger btn-lg stretched-link">
+          Go to Chunk 4
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+    <!-- The Button -->
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm border-0 hover-card">
+      <div class="card-body text-center p-4">
+        <div class="bg-danger text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+          <i class="bi bi-box-seam fs-4"></i>
+        </div>
+        <h5 class="card-title fw-bold">Yo Dont Press here</h5>
+        <p class="card-text text-muted">Final section with additional integrations and goodies.</p>
+        <a href="{{ url_for('theButton') }}" class="btn btn-danger btn-lg stretched-link">
+          Go to Chunk 4
+        </a>
+      </div>
+    </div>
+  </div>
+
+      <!-- Chat -->
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm border-0 hover-card">
+      <div class="card-body text-center p-4">
+        <div class="bg-danger text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+          <i class="bi bi-box-seam fs-4"></i>
+        </div>
+        <h5 class="card-title fw-bold">Press to Chat
+        <p class="card-text text-muted">
+        <a href="{{ url_for('Chat') }}" class="btn btn-danger btn-lg stretched-link">
+          Go to Chat
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+      <!-- Additional Info Section -->
+      <div class="row mt-5">
+        <div class="col-lg-8 mx-auto">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h4 class="card-title text-center mb-4">Quick Tips</h4>
+              <div class="row g-3">
+                <div class="col-md-4 text-center">
+                  <div class="bg-light rounded p-3">
+                    <i class="bi bi-lightning text-primary fs-3"></i>
+                    <h6 class="mt-2 mb-0">Fast Navigation</h6>
+                    <small class="text-muted">Use the navbar for quick access</small>
+                  </div>
+                </div>
+                <div class="col-md-4 text-center">
+                  <div class="bg-light rounded p-3">
+                    <i class="bi bi-phone text-success fs-3"></i>
+                    <h6 class="mt-2 mb-0">Mobile Friendly</h6>
+                    <small class="text-muted">Responsive on all devices</small>
+                  </div>
+                </div>
+                <div class="col-md-4 text-center">
+                  <div class="bg-light rounded p-3">
+                    <i class="bi bi-shield-check text-warning fs-3"></i>
+                    <h6 class="mt-2 mb-0">Secure</h6>
+                    <small class="text-muted">Built with Flask security</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+      <div class="container text-center">
+        <p class="mb-0">&copy; 2024 Your Flask Application. Built with Bootstrap 5 & Flask.</p>
+      </div>
+    </footer>
+
+    <!-- Optional: Bootstrap JS (if you're using JS components like modals) -->
+    <script src="{{ url_for('static', filename='js/bootstrap.bundle.min.js') }}"></script>
+
+    <!-- Custom Styles for Hover Effects -->
+    <style>
+      .hover-card {
+        transition: transform 0.2s ease-in-out;
+      }
+      .hover-card:hover {
+        transform: translateY(-5px);
+      }
+      .stretched-link::after {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+        content: "";
+      }
+    </style>
+
+  </body>
+</html>

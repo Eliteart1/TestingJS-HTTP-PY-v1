@@ -1,0 +1,108 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>f2d3a340-2e04-4072-a37f-2ad8f085de84</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>DomFlaskv1.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>DomFlaskv1</Name>
+    <RootNamespace>DomFlaskv1</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="DomFlaskv1.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="static\css\imported\" />
+    <Folder Include="static\img\finish\" />
+    <Folder Include="static\js\" />
+    <Folder Include="static\css\" />
+    <Folder Include="static\img\" />
+    <Folder Include="templates\" />
+    <Folder Include="static\" />
+    <Folder Include="static\img\head\" />
+    <Folder Include="static\img\body\" />
+    <Folder Include="static\img\legs\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="static\css\imported\bootstrap-grid.css" />
+    <Content Include="static\css\imported\bootstrap-grid.css.map" />
+    <Content Include="static\css\imported\bootstrap-grid.min.css" />
+    <Content Include="static\css\imported\bootstrap-grid.min.css.map" />
+    <Content Include="static\css\imported\bootstrap-grid.rtl.css" />
+    <Content Include="static\css\imported\bootstrap-grid.rtl.css.map" />
+    <Content Include="static\css\imported\bootstrap-grid.rtl.min.css" />
+    <Content Include="static\css\imported\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="static\css\imported\bootstrap-reboot.css" />
+    <Content Include="static\css\imported\bootstrap-reboot.css.map" />
+    <Content Include="static\css\imported\bootstrap-reboot.min.css" />
+    <Content Include="static\css\imported\bootstrap-reboot.min.css.map" />
+    <Content Include="static\css\imported\bootstrap-reboot.rtl.css" />
+    <Content Include="static\css\imported\bootstrap-reboot.rtl.css.map" />
+    <Content Include="static\css\imported\bootstrap-reboot.rtl.min.css" />
+    <Content Include="static\css\imported\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="static\css\imported\bootstrap-utilities.css" />
+    <Content Include="static\css\imported\bootstrap-utilities.css.map" />
+    <Content Include="static\css\imported\bootstrap-utilities.min.css" />
+    <Content Include="static\css\imported\bootstrap-utilities.min.css.map" />
+    <Content Include="static\css\imported\bootstrap-utilities.rtl.css" />
+    <Content Include="static\css\imported\bootstrap-utilities.rtl.css.map" />
+    <Content Include="static\css\imported\bootstrap-utilities.rtl.min.css" />
+    <Content Include="static\css\imported\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="static\img\finish\chunk2.png" />
+    <Content Include="static\img\finish\chunk3.png" />
+    <Content Include="static\js\bootstrap.bundle.js" />
+    <Content Include="static\css\imported\bootstrap.bundle.js.map" />
+    <Content Include="static\js\bootstrap.bundle.min.js" />
+    <Content Include="static\css\imported\bootstrap.bundle.min.js.map" />
+    <Content Include="static\css\imported\bootstrap.css" />
+    <Content Include="static\css\imported\bootstrap.css.map" />
+    <Content Include="static\js\bootstrap.esm.js" />
+    <Content Include="static\css\imported\bootstrap.esm.js.map" />
+    <Content Include="static\js\bootstrap.esm.min.js" />
+    <Content Include="static\css\imported\bootstrap.esm.min.js.map" />
+    <Content Include="static\js\bootstrap.js" />
+    <Content Include="static\css\imported\bootstrap.js.map" />
+    <Content Include="static\css\imported\bootstrap.min.css" />
+    <Content Include="static\css\imported\bootstrap.min.css.map" />
+    <Content Include="static\js\bootstrap.min.js" />
+    <Content Include="static\css\imported\bootstrap.min.js.map" />
+    <Content Include="static\css\imported\bootstrap.rtl.css" />
+    <Content Include="static\css\imported\bootstrap.rtl.css.map" />
+    <Content Include="static\css\imported\bootstrap.rtl.min.css" />
+    <Content Include="static\css\imported\bootstrap.rtl.min.css.map" />
+    <Content Include="static\css\style.css" />
+    <Content Include="static\img\finish\download.jpg" />
+    <Content Include="static\img\finish\chunk4.jpg" />
+    <Content Include="static\js\testJS.js" />
+    <Content Include="static\js\Chat.js" />
+    <Content Include="templates\chunk1.html" />
+    <Content Include="templates\Chat.html" />
+    <Content Include="templates\theButton.html" />
+    <Content Include="templates\chunk4.html" />
+    <Content Include="templates\chunk3.html" />
+    <Content Include="templates\Index.html" />
+    <Content Include="templates\chunk2.html" />
+    <Content Include="Tunnel Powershell Code.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
